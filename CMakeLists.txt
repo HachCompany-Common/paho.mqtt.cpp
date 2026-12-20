@@ -24,7 +24,7 @@
 
 cmake_minimum_required(VERSION 3.13)
 
-project(PahoMqttCpp VERSION "1.6.0")
+project(PahoMqttCpp VERSION "1.7.0")
 
 ## --- Build options ---
 
@@ -103,7 +103,7 @@ if(PAHO_WITH_MQTT_C)
         RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
     )
 else()
-    find_package(eclipse-paho-mqtt-c 1.3.14 REQUIRED)
+    find_package(eclipse-paho-mqtt-c 1.3.17 REQUIRED)
     if(eclipse-paho-mqtt-c_FOUND)
         message(STATUS "Found Paho C v${eclipse-paho-mqtt-c_VERSION}")
     endif()
